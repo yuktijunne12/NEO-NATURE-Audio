@@ -1,2 +1,7 @@
 # NEO-NATURE-Audio
 A futuristic eco-friendly portable speaker designed with smooth matte textures, rounded edges, soft LED glow, recycled bamboo and bioplastic materials, seamless touch-control panel, compact minimal form, inspired by Scandinavian tech aesthetics.
+<img width="1152" height="768" alt="5505f63d22ebfac81c80d4c1890cc768894b953cdf3a0c44a7d7fd3e9511e7cb" src="https://github.com/user-attachments/assets/a9035bd5-b1e9-400c-9055-49506089ec86" />
+ A sustainable speaker, blending advanced technology with eco-conscious materials. While crafting the prompt, I focused on keywords such as “matte textures,” “rounded edges,” “recycled bamboo,” and “bioplastic,” because these details are essential in conveying both the aesthetic and functional aspects of modern product design. Through Shakker AI, I could visually test how minimal form, LED accents, and Scandinavian-inspired simplicity work together in a consumer product.
+<img width="1152" height="768" alt="6eadaae324c88d653dd665afda5cefbd50d2e9791f7c235e340b7d50360780d4" src="https://github.com/user-attachments/assets/3c33aa78-69fe-47b7-b88d-5fc5e51a661c" />
+<img width="1152" height="768" alt="f31e4975c9a548aa1a71cbd88612a7831dff4c957c8737713526a0efe601fe8f" src="https://github.com/user-attachments/assets/9520d529-0f73-4575-a028-103e5b45bf49" />
+<img width="1152" height="768" alt="5cc22cb39df37ec8062e40a57be8f57e41f73a6d8d629c4b59585c95c3b8af84" src="https://github.com/user-attachments/assets/bb219860-f3ba-4999-a6ef-8ec0d69f5958" />
